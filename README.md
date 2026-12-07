@@ -131,6 +131,7 @@ Here's the breakdown of the most demanded skills for data analysts in 2023
 | Python   | 4330         |
 | Tableau  | 3745         |
 | Power BI | 2609         |
+
 *Table of the demand for the top 5 skills in data analyst job postings*
 
 ### 4. Skills Based on Salary
